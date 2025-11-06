@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>File Metadata Microservice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen flex items-center justify-center bg-gradient-to-br from-rose-100 via-white to-sky-100">
+    <div class="bg-white/70 backdrop-blur-md rounded-2xl shadow-lg p-8 w-full max-w-md border border-white/50">
+      <h1 class="text-2xl font-semibold text-gray-800 text-center mb-4">📁 File Metadata Microservice</h1>
+      <p class="text-center text-gray-500 mb-6">Upload a file to see its name, type, and size</p>
+
+      <form
+        enctype="multipart/form-data"
+        method="POST"
+        action="/api/fileanalyse"
+        class="flex flex-col gap-4"
+      >
+        <input
+          id="fileInput"
+          type="file"
+          name="upfile"
+          required
+          class="file:bg-gradient-to-r file:from-blue-200 file:to-pink-200 file:text-gray-800 file:font-medium file:px-4 file:py-2 file:rounded-full hover:file:opacity-80 transition"
+        />
+        <button
+          type="submit"
+          class="mt-3 bg-gradient-to-r from-sky-300 to-rose-300 text-gray-800 px-4 py-2 rounded-full hover:opacity-90 font-semibold transition"
+        >
+          Upload
+        </button>
+      </form>
+
+      <p class="text-center text-sm text-gray-400 mt-6">Built by <span class="font-semibold text-gray-600">faidmaya</span></p>
+    </div>
+  </body>
+</html>
